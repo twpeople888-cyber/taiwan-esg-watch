@@ -1,0 +1,46 @@
+{
+  "week_ending": "2026-12-18",
+  "mode": "automated",
+  "items": [
+    {
+      "id": "4764ccb000d93c74f47b",
+      "title": "金融監督管理委員會召開本國銀行總經理第62次業務聯繫會議",
+      "announcement_date": "2026-12-15",
+      "status": "unverified",
+      "status_hint": "待人工確認",
+      "source_title": "金管會新聞稿",
+      "source_url": "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202612150003&dtable=News&id=96&mcustomize=news_view.jsp&parentpath=0%2C2",
+      "summary": "金融監督管理委員會(下稱金管會)於本(115)年12月15日召開「本國銀行總經理第62次業務聯繫會議」，由銀行局童局長政彰主持，針對近期金融重要政策及關注議題，與本國銀行總經理進行交流，請各銀行持續支持及配合辦理，主要包括： 一、持續精進電子銀行安全控管及金融消費者保護。隨著數位金融服務普及，金融機構除應持續精進電子銀行業務安全控管外，亦可透過財團法人金融消費評議中心相關評議案例，掌握實際爭議所反映之問題、風險或缺失，據以檢視內部控制及服務流程等作業，持續精進金融消費者保護措施，在推動數位金融創新及便利服務的同時，兼顧交易安全與金融消費者權益。 二、秉持「試辦有期，專區永續」的理念，金管會已於本(115)年10月將銀行辦理家族辦公室顧問業務擴大至地方資產管理專區外辦理，並訂定「銀行辦理家族辦公室顧問業務規範」，以利銀行穩健發展；另於11月修正「金融業申請進駐地方資產管理專區試辦業務作業原則」，優化暨新增銀行國際金融業務及高資產業務，並擴大跨境金融服務範圍。金管會亦期許銀行在風險妥適控管前提下，持續發揮專業優勢、深化跨業合作，進一步強化我國資產管理產業之發展動能與國際競爭力。 三、在金融防詐方面，金管會表示，近期金融機構臨櫃關懷攔阻成效良好，警示帳戶數自114年11月起持續下降，顯示金融阻詐措施已逐步展現成效。金管會於本年陸續修正「金融機構及提供虛擬資產服務之事業或人員防制詐欺犯罪危",
+      "importance": "依 ESG／GHG／MRV 關鍵字自動篩選；不代表重大政策判定。",
+      "taiwan_impact": "適用對象、義務及政策狀態請參閱原文並人工確認。",
+      "effective_date": null,
+      "reviewed": false
+    }
+  ],
+  "coverage": [
+    {
+      "id": "fsc",
+      "name": "金管會新聞稿",
+      "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+      "status": "ok",
+      "entries": 596,
+      "rejected": 0,
+      "sha256": "a111c48a541d6677ead786ffa3dc3f077b2f09d0d54a5923d15ee3cb3f6fdcea"
+    },
+    {
+      "id": "fsc-law",
+      "name": "金管會法令函釋",
+      "url": "https://www.fsc.gov.tw/RSS/Newlaw?serno=201202290008&language=chinese",
+      "status": "failed",
+      "error": "ParseError: mismatched tag: line 12, column 11"
+    },
+    {
+      "id": "moenv",
+      "name": "環境部新聞發布",
+      "url": "https://www.moenv.gov.tw/press/press-releases/2626.html",
+      "status": "failed",
+      "error": "ValueError: no dated official links; blocked or schema changed"
+    }
+  ],
+  "learning_note": "GHG 為溫室氣體；MRV 為監測、報告與查證。自動篩選不等於政策查證。"
+}
